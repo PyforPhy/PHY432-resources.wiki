@@ -1,4 +1,4 @@
-Installing a complex scientific computing environment or a diverse set of laptops is very challenging. Even though [our instructions](https://py4phy.github.io/PHY432/modules/setup_unix/environment_installation/) work for most students, there are many ways in which something can not quite work the way as expected.
+Installing a complex scientific computing environment or a diverse set of laptops is very challenging. Even though [our instructions](https://pyforphy.github.io/PHY432/modules/setup_unix/environment_installation/) work for most students, there are many ways in which something can not quite work the way as expected.
 
 This page collects notes and recipes on **trouble shooting** (or "debugging" as we say) the installation process. 
 
@@ -112,7 +112,7 @@ Then add it to your bash start up file:
    ```bash
    cat >> $HOME/.bash_profile << 'EOF'
    # PHY432 add atom to PATH for git-bash
-   # see https://github.com/Py4Phy/PHY432-resources/wiki/installation-troubleshooting
+   # see https://github.com/PyforPhy/PHY432-resources/wiki/installation-troubleshooting
    MYATOMDIR="/c/Users/YOURNAME/AppData/Local/atom/app-X.Y.Z"
    export PATH="$PATH:$MYATOMDIR"
    unset MYATOMDIR
