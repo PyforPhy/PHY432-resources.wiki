@@ -1,4 +1,4 @@
-Resources and notes for the [ASU PHY 432 Computational Methods in Physics](https://pyfor4phy.github.io/PHY432/) class, **specific for ASU students.**
+Resources and notes for the [ASU PHY 432 Computational Methods in Physics](https://pyforphy.github.io/PHY432/) class, **specific for ASU students.**
 
 ----
 
