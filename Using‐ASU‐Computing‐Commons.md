@@ -7,7 +7,7 @@ These instructions may be outdated. Please contact your
 
 ----
 
-To work on problems outside class hours, got to the ASU Tempe campus [Computing Commons 102](https://ucc.asu.edu/sites/hours-and-locations/tempe-locations/cpcom-102/) (**CPCOM 102**) on Palm Walk between the ASU Bookstore and Physical Education Building West. 
+To work on problems outside class hours, got to the ASU Tempe campus [Computing Commons 102](https://asu.my.salesforce-sites.com/kb/articles/FAQ/Computing-Sites-Usage-Guidelines/?l=en_US&fs=RelatedArticle) (**CPCOM 102**) on Palm Walk between the ASU Bookstore and Physical Education Building West. 
 
 Use the **iMacs** near the back of the room. Boot the *Mac OS X* environment (use your ASURITE username and password). (The on-switch is at the back on the left hand side, just in case.)
 
