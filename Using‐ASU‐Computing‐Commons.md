@@ -3,7 +3,7 @@ Resources and notes for the [ASU PHY 432 Computational Methods in Physics](https
 ----
 
 These instructions may be outdated. Please contact your
-[instructor](https://py4phy.github.io/PHY432/staff/) if you need any help.
+[instructor](https://pyforphy.github.io/PHY432/staff/) if you need any help.
 
 ----
 
